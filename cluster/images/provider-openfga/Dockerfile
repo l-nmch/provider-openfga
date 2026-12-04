@@ -22,7 +22,7 @@ ARG GO_X_TEXT_VERSION=v0.44.0
 # renovate: datasource=go depName=google.golang.org/grpc
 ARG GRPC_VERSION=v1.84.0
 # renovate: datasource=go depName=go.opentelemetry.io/otel
-ARG OTEL_VERSION=v1.47.0
+ARG OTEL_VERSION=v1.48.0
 RUN go get "golang.org/x/net@${GO_X_NET_VERSION}" "golang.org/x/text@${GO_X_TEXT_VERSION}" \
     "google.golang.org/grpc@${GRPC_VERSION}" "go.opentelemetry.io/otel@${OTEL_VERSION}" && go mod tidy
 RUN CGO_ENABLED=0 GOOS=${TARGETOS} GOARCH=${TARGETARCH} \
