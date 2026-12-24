@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.7](https://github.com/l-nmch/provider-openfga/compare/v0.1.6...v0.1.7) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major go dependencies ([0a37683](https://github.com/l-nmch/provider-openfga/commit/0a37683e433f65235c1d46e053dcd2c5708499b9))
+
 ## [0.1.6](https://github.com/l-nmch/provider-openfga/compare/v0.1.5...v0.1.6) (2026-11-27)
 
 
